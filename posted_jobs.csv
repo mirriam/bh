@@ -1,4 +1,113 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+LogRhythm SIEM Engineer,Full-time,Bachelor's Degree,6 - 10 Years,المحافظة الشمالية البحرين,Information Technology,2026-12-01,2027-03-19,"Role snapshot About the role Beyon Cyber is hiring an expert-level Log Rhythm SIEM Engineer to own the Log Rhythm platform end to end for our managed security clients. You will be the Cyber Defense Center's subject-matter authority on Log Rhythm: its architecture, its data, its detections and its integrations. Beyon Cyber is a Bahrain-based managed security services provider serving organisations across the GCC. Our Cyber Defense Center runs a 24/7 SOC supported by detection engineering, threat intelligence and platform engineering teams. The role is hands-on, with day-to-day work on Open Collector, MPE rule development and scripting in Power Shell and Python. You will keep Log Rhythm deployments healthy, make sure the right logs arrive correctly parsed, and build detections whose alarms give SOC analysts the context they need to investigate. Key responsibilities Platform engineering and health.
+
+• Design, deploy and maintain Log Rhythm SIEM components: Platform Manager, Data Processors, Data Indexers, AI Engine, Web Console, System Monitor agents and Open Collector.
+
+• Monitor platform health and capacity: MPS, processing and indexing latency, spooling, agent heartbeats, disk, service status and licensing.
+
+• Troubleshoot log sources that stop reporting or show as unidentified or unparsed, tracing from the agent through to the Data Processor and Indexer.
+
+• Plan and carry out upgrades, patches and configuration changes through change management.
+
+• Maintain backup, archiving and high-availability arrangements, and the supporting stack: Windows Server, SQL Server and the indexing layer.
+
+• Run DR failover drills with customers, and write the drill reports and follow-up actions. Log source onboarding and Open Collector
+
+• Onboard log sources over syslog, flat file, Windows event logs, databases, APIs and cloud connectors, across network, endpoint, identity, cloud and application technologies.
+
+• Set up and troubleshoot Open Collector and its beats (Generic Beat, Webhook Beat and vendor beats), including container and service issues, duplicate logs, MPS spikes and pipeline problems.
+
+• Onboard custom and Saa S applications that have no out-of-the-box support, using Generic Beat, Webhook Beat, REST API polling, or Python or Power Shell collection scripts.
+
+• Check data quality at onboarding: correct timestamps and time zones, and no dropped or duplicated logs.
+
+• Work with customers and with Log Rhythm Professional Services and Support on escalations and vendor cases. Parsing, detection and tuning
+
+• Build custom log source types, MPE rules and sub-rules with regex, deploy them through custom MPE policies, and test against live logs before go-live.
+
+• Write and tune AI Engine correlation rules, alarm rules, lists and Knowledge Base modules, mapped to the customer's use case framework and MITRE ATT&CK.
+
+• Review alarm volumes, find noisy rules, and tune or suppress them without losing coverage, working with Detection Engineering and the SOC.
+
+• Make sure every alarm carries the host, user and log-source context an analyst needs to act on it.
+
+• Build dashboards, saved searches and scheduled reports.
+
+• Investigate security alerts with the SOC and incident responders, and support complex searches and log analysis. Automation and integration
+
+• Automate routine work such as log source health checks, alarm and drilldown exports, tuning reports and ingestion checks with Python and Power Shell.
+
+• Use the Log Rhythm REST APIs (Search, Alarm, Case and Admin) and build or maintain Smart Response plugins to connect the SIEM with SOAR, ticketing and AI triage platforms, including Beyon Cyber's AI SOC platform, Orryx. Compliance and documentation
+
+• Keep SIEM configurations in line with CBB requirements, PCI DSS and other applicable frameworks.
+
+• Define SIEM use cases that cover regulatory monitoring and reporting requirements.
+
+• Support customer and regulatory audits with evidence.
+
+• Write and maintain runbooks, SOPs, parser notes, onboarding guides and architecture documentation. Client and team support
+
+• Act as the technical point of contact for clients on Log Rhythm matters, including onboarding and service reviews.
+
+• Coach other engineers and SOC analysts on the platform. Required qualifications and experience
+
+• 6+ years hands-on with Log Rhythm SIEM administration and engineering, including multi-component deployments and upgrades.
+
+• Experience troubleshooting Open Collector and beats, including Generic Beat for custom sources.
+
+• Strong regex skills, a track record of writing MPE rules, and comfort reading raw logs from Windows, Linux, network, security, and cloud or Saa S sources.
+
+• Demonstrated experience building and tuning AI Engine correlation rules and alarms.
+
+• Solid understanding of log collection methods: syslog, flat file, System Monitor agents, database, API-based and cloud collection.
+
+• Scripting in Power Shell and Python, and working with REST APIs and JSON.
+
+• Working knowledge of Windows Server, SQL Server and Linux administration, networking fundamentals, and Docker for Open Collector.
+
+• Good understanding of threat detection, incident response, MITRE ATT&CK and SOC workflows.
+
+• Experience working through change requests and producing technical documentation.
+
+• Clear written and spoken English, and confidence dealing directly with client technical teams.
+
+• Bachelor's degree in Computer Science, Information Security or a related field, or equivalent practical experience. Preferred qualifications
+
+• Log Rhythm certifications (LRPA, LRDE, LRSA or Log Rhythm Certified Professional).
+
+• Experience in a managed security services provider (MSSP) or multi-client environment.
+
+• Exposure to other SIEM and pipeline tools such as Splunk, Microsoft Sentinel, Forti SIEM or Cribl, and to migrating detections and log sources between platforms.
+
+• Experience building Smart Response plugins or SOAR integrations.
+
+• Familiarity with EDR/XDR tooling.
+
+• Experience supporting regulated sectors such as banking, insurance and telecom, and familiarity with the CBB Rulebook, PCI DSS and ISO 27001.
+
+• Industry certifications such as GIAC (GCIA, GCDA, GMON), CISSP or equivalent.
+
+• Arabic language preferred. What we offer
+
+• Ownership of a core security platform, with direct influence on how it is engineered and used.
+
+• Exposure to varied client environments across the GCC, in sectors including finance and telecom.
+
+• Work alongside the teams building Beyon Cyber's own AI-driven SOC platform, Orryx. How to apply Send your CV to jobs@beyoncyber. com with the subject line ""Log Rhythm SIEM Engineer"". Applications close on 24 th December 2026 Beyon Cyber is an equal opportunity employer. Only shortlisted candidates will be contacted.",jobs@beyoncyber.com,https://bh.linkedin.com/company/beyon-cyber,Beyon Cyber,http://beyoncyber.com/sites/default/beyfiles/2025-10/logo.svg,Information Technology,,,http://beyoncyber.com,"1095, Road 1425, Block 1014, Hamala, Kingdom of Bahrain","Beyon Cyber, part of the @Beyon Group, is redefining cybersecurity in the Middle East. Headquartered in Bahrain, we operate the largest private sector Cybersecurity Operations Centre (CSOC) in the Kingdom - a 24/7 hub for advanced threat detection, response, and resilience.
+
+With over 14 years of extensive experience in cyber operations, a team of 100% SANS-certified defenders, and a complete portfolio of cybersecurity offerings, we bring world-class cybersecurity capabilities to organizations across the region. Our approach combines deep local insight with trusted global partnerships to protect and empower businesses, governments, and critical infrastructure.
+
+Our comprehensive portfolio includes:
+• Managed Security Services: Continuous monitoring and defense against evolving cyber threats.
+• Advanced End-to-End Solutions: Cutting-edge technologies that secure complex digital environments.
+• Strategic Advisory Services: Expert guidance to strengthen cybersecurity posture and compliance.
+
+Whether we’re securing national infrastructure, protecting enterprise operations, or enabling SMEs to grow safely, our approach is proactive, adaptive, and rooted in trust. We don’t just respond to cyber risks — we anticipate them.
+
+At Beyon Cyber, we’re building a safer, smarter digital future for Bahrain and beyond.
+
+Learn more at beyoncyber.com
+Phone: +973 17006006",https://bh.linkedin.com/jobs/view/logrhythm-siem-engineer-at-beyon-cyber-4492605031,2027-03-19,
 Academic Director,Full-time,Master's Degree,3 - 5 Years,البحرين,"Technology, Information and Internet",2026-12-13,2027-03-19,"We are seeking an experienced and dynamic Academic Director to lead and oversee academic operations, ensure quality education, and maintain high teaching and learning standards. The ideal candidate will provide academic leadership, manage faculty performance, and ensure the effective implementation of academic policies and institutional objectives. Key Responsibilities Lead and manage overall academic operations. Develop and implement academic policies, plans, and strategies. Monitor curriculum implementation and teaching quality. Supervise faculty members and academic department heads. Evaluate student academic performance and learning outcomes. Ensure effective academic planning, scheduling, and resource management. Organize faculty development and training programs. Maintain academic standards and ensure compliance with institutional requirements. Coordinate with management, faculty, students, and parents where required. Prepare academic performance reports and recommend improvements. Requirements Master's degree in Education, Educational Leadership, or a relevant academic discipline. Minimum 5–8 years of relevant academic or educational management experience. Previous experience in an academic leadership or administrative role preferred. Strong leadership, communication, and decision-making skills. Excellent organizational and problem-solving abilities. Good understanding of curriculum development, academic planning, and quality assurance. Key Competencies Academic Leadership Educational Management Curriculum Development Faculty Management Academic Quality Assurance Strategic Planning Performance Evaluation.",https://www.techspectrumaisolutions.com,https://www.linkedin.com/company/techspectrumaisolutions,Tech Spectrum AI Solutions,https://media.licdn.com/dms/image/v2/D4D0BAQHRrRkw7z_pfg/company-logo_200_200/B4DZsCyPWRGsAU-/0/1765278283975/techspectrumaisolutions_logo?e=2147483647&v=beta&t=9zHIjpWUi3IUPGaEn_5HaGd5C3TK9VMymRLmeqcWBts,"Technology, Information and Internet",2024,Nonprofit,https://www.techspectrumaisolutions.com,"Lahore, Punjab","Tech Spectrum AI Solutions specializes in AI-driven recruitment—candidate sourcing, headhunting and end-to-end hiring using automated screening and intelligent recruitment workflows—to accelerate talent acquisition and enable faster, smarter hiring decisions.",https://bh.linkedin.com/jobs/view/academic-director-at-tech-spectrum-ai-solutions-4503384297,2027-03-19,"٤٠٫٠٠ US$
  -
  ٤٦٫٠٠ US$"
